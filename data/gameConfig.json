@@ -1,0 +1,78 @@
+{
+  "starting": {
+    "lives": 7,
+    "wave": 1,
+    "grantedUpgrades": []
+  },
+  "progression": {
+    "scoreBracketPerWave": 260,
+    "livesOnWaveClear": 1,
+    "maxLives": 7
+  },
+  "wordSpeed": {
+    "base": 78,
+    "perWave": 10,
+    "jitterMin": 0.82,
+    "jitterSpread": 0.28
+  },
+  "spawn": {
+    "intervalStartSec": 2.25,
+    "intervalMinSec": 0.58,
+    "intervalShrinkPerWaveSec": 0.08
+  },
+  "wrongKey": {
+    "speedMultiplier": 1.08
+  },
+  "player": {
+    "size": 36,
+    "hitRadiusExtra": 48
+  },
+  "spawnRing": {
+    "diagonalFactor": 0.34,
+    "extraPadding": 48
+  },
+  "combo": {
+    "killBonusDivisor": 8,
+    "killBonusStepPoints": 5,
+    "letterPopupEvery": 5,
+    "killExtraPopupMinCombo": 10
+  },
+  "scoring": {
+    "killBasePoints": 10
+  },
+  "time": {
+    "maxFrameDeltaSec": 0.05
+  },
+  "ui": {
+    "wordFontSize": 13,
+    "hudFontSize": 10,
+    "padX": 10,
+    "padY": 6
+  },
+  "upgrades": {
+    "offerCount": 3,
+    "maxUniqueTypes": 8
+  },
+  "chaos": {
+    "crackedAfterSec": 72,
+    "bonusPickEverySec": 55,
+    "firstUnlockBonusPick": true,
+    "frenzyAfterSec": 140
+  },
+  "pickups": {
+    "healWordChance": 0.045,
+    "healAmount": 1,
+    "maxHealWordsOnScreen": 2
+  },
+  "debug": {
+    "enabled": false,
+    "freezeWords": true,
+    "noWordDamage": true,
+    "noWrongKeySpeed": false,
+    "spawnIntervalMul": 2,
+    "fakeRunTimeSec": 0,
+    "crackedShopUnlocked": false,
+    "manualSpawn": true,
+    "skipUpgradePick": false
+  }
+}
